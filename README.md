@@ -5,12 +5,11 @@
 > **Pregunta:** *"¿Cuánto vendimos en CDMX en octubre vs presupuesto?"*
 > **Respuesta del agente:** *"Octubre · CDMX: $1,765,000 vs $1,813,000 de presupuesto: −$48,000 (−2.6%)."*
 
-<!-- VIDEO: reemplaza la línea de abajo con el enlace a tu demo (YouTube no listado o LinkedIn) -->
-▶️ **[Ver la demo en video](https://TU-ENLACE-AL-VIDEO)**
+### 👉 [Pruébalo aquí: demo interactiva](https://alainmauricio.github.io/finbot-ai-agent-whatsapp/)
 
-<!-- CAPTURAS: sube docs/demo-chat.png y docs/demo-confirmar.png y quita los comentarios -->
-<!-- ![Chat con el agente](docs/demo-chat.png) -->
-<!-- ![Modificación con confirmación](docs/demo-confirmar.png) -->
+Haz una pregunta y mira la respuesta en el teléfono y el cambio en la hoja de cálculo. La demo recrea cómo responde el agente, con datos ficticios.
+
+[![Demo interactiva de FinBot](docs/demo.png)](https://alainmauricio.github.io/finbot-ai-agent-whatsapp/)
 
 ## El problema
 
@@ -59,6 +58,6 @@ Este es un repositorio de presentación del proyecto. La implementación (workfl
 ## Autor
 
 **Alain Mauricio Hernández** · AM Automation AI
-[LinkedIn](https://www.linkedin.com/in/TU-PERFIL) · [TU CORREO]
+[LinkedIn](https://www.linkedin.com/in/amhernandez1986) · [alainmauricioh@gmail.com](mailto:alainmauricioh@gmail.com)
 
 © 2026 Alain Mauricio Hernández. Todos los derechos reservados.
